@@ -1,0 +1,372 @@
+    <!DOCTYPE html>
+    <html lang="en" dir="ltr">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <header>
+    <nav>
+        <div class="logo">&lt; Abdo Mohamed &gt;</div>
+        <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a href="Abdo_Mohamed_Abdo_Abdelaziz.pdf" class="cv-btn" download>Download CV</a>
+        </div>
+    </nav>
+    </header>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+    <div class="container hero-grid">
+        <div>
+        <h1>Hi, I'm Abdo Mohamed<br><span>.NET Backend Developer</span></h1>
+        <p>Computer Science graduate (GPA 3.51) specializing in ASP.NET Core, Clean Architecture, and RESTful API development — with hands-on experience in software testing, CI/CD, and cloud deployment.</p>
+        <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <div class="social-row">
+            <a href="https://linkedin.com/in/abdo-mohamed18" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-9h3v9zm-1.5-10.28c-.97 0-1.75-.78-1.75-1.75s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.75-1.75 1.75zm13.5 10.28h-3v-4.5c0-1.07-.02-2.45-1.5-2.45-1.5 0-1.73 1.17-1.73 2.37v4.58h-3v-9h2.88v1.23h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v4.74z"/></svg>
+            LinkedIn
+            </a>
+            <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.58v-2.17c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
+            GitHub
+            </a>
+            <a href="tel:+201124307904">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4.5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+            +20 112 430 7904
+            </a>
+        </div>
+        </div>
+        <div class="photo-wrap">
+        <img src="Abduh.jpg" alt="Abdo Mohamed" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder" style="display:none;">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+            Add Abduh.jpg here
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about">
+    <div class="container">
+        <div class="section-head">
+        <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+        <p>I'm a motivated .NET Backend Developer and Computer Science graduate from Benha National University (GPA 3.51/4.0, June 2026). I specialize in building robust, scalable backend systems using ASP.NET Core, C#, Entity Framework Core, and SQL Server — following Clean Architecture, SOLID principles, CQRS, and Design Patterns.</p>
+        <p>I've gained practical experience through internships in software testing at DEPI and CRM customization at Ejada, and I've sharpened my problem-solving skills through 2x ECPC Local Contest participation. I'm driven by a passion for writing clean, maintainable code and building APIs that perform at scale.</p>
+        </div>
+    </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section id="skills">
+    <div class="container">
+        <div class="section-head">
+        <h2>Skills</h2>
+        </div>
+        <div class="skills-grid">
+        <div class="skill-group">
+            <h4>Backend</h4>
+            <div class="skill-list">
+            <span class="skill-chip">ASP.NET Core</span>
+            <span class="skill-chip">RESTful APIs</span>
+            <span class="skill-chip">JWT Auth</span>
+            <span class="skill-chip">Hangfire</span>
+            <span class="skill-chip">Docker</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>Architecture</h4>
+            <div class="skill-list">
+            <span class="skill-chip">Clean Architecture</span>
+            <span class="skill-chip">CQRS</span>
+            <span class="skill-chip">Repository Pattern</span>
+            <span class="skill-chip">Unit of Work</span>
+            <span class="skill-chip">SOLID</span>
+            <span class="skill-chip">Design Patterns</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>Languages</h4>
+            <div class="skill-list">
+            <span class="skill-chip">C#</span>
+            <span class="skill-chip">C++</span>
+            <span class="skill-chip">Java</span>
+            <span class="skill-chip">SQL</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>Database</h4>
+            <div class="skill-list">
+            <span class="skill-chip">SQL Server</span>
+            <span class="skill-chip">Entity Framework Core</span>
+            <span class="skill-chip">DB Design</span>
+            <span class="skill-chip">Query Optimization</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>Testing</h4>
+            <div class="skill-list">
+            <span class="skill-chip">Manual Testing</span>
+            <span class="skill-chip">Selenium WebDriver</span>
+            <span class="skill-chip">Postman</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>Tools & Cloud</h4>
+            <div class="skill-list">
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">GitHub</span>
+            <span class="skill-chip">AWS</span>
+            <span class="skill-chip">Firebase</span>
+            <span class="skill-chip">HTML/CSS/Bootstrap</span>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ── EXPERIENCE ── -->
+    <section id="experience">
+    <div class="container">
+        <div class="section-head">
+        <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-date">Nov 2024<br>— May 2025</div>
+            <div>
+            <h3>Digital Egypt Pioneers Initiative (DEPI)</h3>
+            <div class="timeline-role">Software Testing Intern</div>
+            <ul>
+                <li>Executed comprehensive manual and automated test cases across web applications.</li>
+                <li>Developed Selenium WebDriver automation scripts for regression and functional workflows.</li>
+                <li>Documented and tracked bugs using Jira; collaborated closely with development teams to ensure quality standards.</li>
+                <li>Gained hands-on experience with software QA methodologies, Postman API testing, and agile practices.</li>
+            </ul>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">Aug 2024<br>— Sep 2024</div>
+            <div>
+            <h3>Ejada Company</h3>
+            <div class="timeline-role">Software Engineering Trainee — MS Dynamics CRM</div>
+            <ul>
+                <li>Completed a specialized internship focused on Microsoft Dynamics CRM customization and configuration.</li>
+                <li>Gained practical experience managing CRM modules including Sales, Customer Service, and Marketing.</li>
+                <li>Recognized by the organization for dedication and strong contributions during the internship period.</li>
+            </ul>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2022 — 2026</div>
+            <div>
+            <h3>Benha National University</h3>
+            <div class="timeline-role">B.Sc. Computer Science — GPA 3.51 / 4.0</div>
+            <ul>
+                <li>Graduated June 2026 with strong academic performance in algorithms, data structures, and software engineering.</li>
+                <li>Participated in ECPC Local Contest twice, honing competitive problem-solving and algorithmic skills.</li>
+                <li>Completed graduation project (CarWare) as Backend Developer using ASP.NET Core and Clean Architecture.</li>
+            </ul>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section id="projects">
+    <div class="container">
+        <div class="section-head">
+        <h2>Selected Projects</h2>
+        </div>
+        <div class="projects">
+
+        <div class="project-card featured">
+            <div class="project-index">01</div>
+            <div>
+            <h3>CarWare — Car Marketplace Platform</h3>
+            <div class="project-badge">⭐ Graduation Project</div>
+            <p>A full-featured car marketplace backend built with ASP.NET Core Web API following Clean Architecture and CQRS patterns. Implements secure JWT-based authentication, real-time Firebase push notifications, background job scheduling via Hangfire, and containerized deployment using Docker. Integrated with AWS for cloud hosting and SQL Server for optimized data persistence.</p>
+            <div class="tag-row">
+                <span class="tag">#ASP.NET Core</span>
+                <span class="tag">#Clean Architecture</span>
+                <span class="tag">#CQRS</span>
+                <span class="tag">#EF Core</span>
+                <span class="tag">#JWT</span>
+                <span class="tag">#Docker</span>
+                <span class="tag">#Firebase</span>
+                <span class="tag">#Hangfire</span>
+                <span class="tag">#AWS</span>
+                <span class="tag">#SQL Server</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-index">02</div>
+            <div>
+            <h3>Automation Exercise — Test Automation Suite</h3>
+            <div class="project-badge">DEPI Graduation Project</div>
+            <p>A complete test automation project targeting the Automation Exercise web platform. Includes manual functional test cases for the signup flow and Selenium WebDriver scripts covering end-to-end workflows, regression scenarios, and edge cases.</p>
+            <div class="tag-row">
+                <span class="tag">#Selenium WebDriver</span>
+                <span class="tag">#Manual Testing</span>
+                <span class="tag">#Regression Testing</span>
+                <span class="tag">#QA</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-index">03</div>
+            <div>
+            <h3>BlogSystemAPI</h3>
+            <p>A production-ready blogging platform API built with ASP.NET Core Web API. Features JWT authentication, role-based access control, category management, and nested commenting. Designed with clean separation of concerns and secure authorization middleware.</p>
+            <div class="tag-row">
+                <span class="tag">#ASP.NET Core</span>
+                <span class="tag">#JWT</span>
+                <span class="tag">#RBAC</span>
+                <span class="tag">#EF Core</span>
+                <span class="tag">#SQL Server</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-index">04</div>
+            <div>
+            <h3>ToDoList REST API</h3>
+            <p>A secure task management REST API supporting full CRUD operations with JWT authentication and role-based authorization. Integrated Entity Framework Core for efficient database management and migration. Built with clean, maintainable code following SOLID principles.</p>
+            <div class="tag-row">
+                <span class="tag">#ASP.NET Core</span>
+                <span class="tag">#REST API</span>
+                <span class="tag">#EF Core</span>
+                <span class="tag">#JWT</span>
+                <span class="tag">#SOLID</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ── CERTIFICATES ── -->
+    <section id="certificates">
+    <div class="container">
+        <div class="section-head">
+        <h2>Certificates & Achievements</h2>
+        </div>
+        <div class="cert-grid">
+        <div class="cert-card">
+            <h4>Software Testing</h4>
+            <div class="cert-issuer">Digital Egypt Pioneers Initiative — DEPI</div>
+            <div class="cert-date">2024 – 2025</div>
+        </div>
+        <div class="cert-card">
+            <h4>Microsoft Dynamics CRM</h4>
+            <div class="cert-issuer">Ejada Company — Specialized Programs</div>
+            <div class="cert-date">2024</div>
+        </div>
+        <div class="cert-card">
+            <h4>Introduction to Cyber Security</h4>
+            <div class="cert-issuer">Maspero — Egyptian Radio & TV Union</div>
+            <div class="cert-date">2024</div>
+        </div>
+        <div class="cert-card">
+            <h4>ECPC Local Contest — 2× Participant</h4>
+            <div class="cert-issuer">Egyptian Collegiate Programming Contest</div>
+            <div class="cert-date">Problem Solving & Algorithms</div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" style="border-bottom: none;">
+    <div class="container">
+        <div class="section-head">
+        <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-wrap">
+        <p>Have a backend project, job opportunity, or just want to connect? Send me a message and I'll get back to you quickly.</p>
+        <div class="contact-info">
+            <a href="mailto:abduh.mohamed188@gmail.com">✉ abduh.mohamed188@gmail.com</a>
+            <a href="tel:+201124307904">☎ +20 112 430 7904</a>
+            <a href="https://linkedin.com/in/abdo-mohamed18" target="_blank" rel="noopener noreferrer">in LinkedIn — /abdo-mohamed18</a>
+            <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">⌥ GitHub — /abduhMohammed</a>
+        </div>
+        <form id="contactForm">
+            <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" required placeholder="Your name">
+            </div>
+            <div>
+            <label for="email">Your Email</label>
+            <input type="email" id="email" required placeholder="example@email.com">
+            </div>
+            <div>
+            <label for="message">Message</label>
+            <textarea id="message" required placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+            <p class="form-note">This opens your email app with the message pre-filled.</p>
+        </form>
+        </div>
+    </div>
+    </section>
+
+    <footer>
+    © <span id="year"></span> Abdo Mohamed Abdo Abdelaziz — .NET Backend Developer
+    </footer>
+
+    <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        const name    = document.getElementById('name').value;
+        const email   = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+
+        const myEmail = "abduh.mohamed188@gmail.com";
+        const subject = encodeURIComponent("Portfolio message from " + name);
+        const body    = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+
+        window.location.href = `mailto:${myEmail}?subject=${subject}&body=${body}`;
+    });
+    </script>
+
+    </body>
+    </html>
