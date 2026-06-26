@@ -208,21 +208,26 @@
             <div>
             <h3>CarWare — Car Marketplace Platform</h3>
             <div class="project-badge">⭐ Graduation Project</div>
-            <p>A full-featured car marketplace backend built with ASP.NET Core Web API following Clean Architecture and CQRS patterns. Implements secure JWT-based authentication, real-time Firebase push notifications, background job scheduling via Hangfire, and containerized deployment using Docker. Integrated with AWS for cloud hosting and SQL Server for optimized data persistence.</p>
+
+            <p>
+                A full-stack car marketplace platform featuring a React web application,
+                an Android mobile app, and a scalable ASP.NET Core backend for vehicle
+                management, service booking, and real-time communication.
+            </p>
+
             <div class="tag-row">
                 <span class="tag">#ASP.NET Core</span>
-                <span class="tag">#Clean Architecture</span>
-                <span class="tag">#CQRS</span>
-                <span class="tag">#EF Core</span>
-                <span class="tag">#JWT</span>
-                <span class="tag">#Docker</span>
-                <span class="tag">#Firebase</span>
-                <span class="tag">#Hangfire</span>
-                <span class="tag">#AWS</span>
+                <span class="tag">#React</span>
+                <span class="tag">#Android</span>
                 <span class="tag">#SQL Server</span>
+                <span class="tag">#JWT</span>
             </div>
             <div class="project-links">
-                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+                <a href="https://github.com/CarWaree" target="_blank" rel="noopener noreferrer">Source Code</a>
+                
+                <a href="#" id="openCaseStudy">
+                    Case Study
+                </a>
             </div>
             </div>
         </div>
@@ -240,7 +245,7 @@
                 <span class="tag">#QA</span>
             </div>
             <div class="project-links">
-                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+                <a href="https://github.com/abduhMohammed/Automation_Exercise_Final_Project" target="_blank" rel="noopener noreferrer">Source Code</a>
             </div>
             </div>
         </div>
@@ -258,7 +263,7 @@
                 <span class="tag">#SQL Server</span>
             </div>
             <div class="project-links">
-                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+                <a href="https://github.com/abduhMohammed/BlogSystemAPI" target="_blank" rel="noopener noreferrer">Source Code</a>
             </div>
             </div>
         </div>
@@ -276,7 +281,7 @@
                 <span class="tag">#SOLID</span>
             </div>
             <div class="project-links">
-                <a href="https://github.com/abduhMohammed" target="_blank" rel="noopener noreferrer">Source Code</a>
+                <a href="https://github.com/abduhMohammed/ToDoListAPI" target="_blank" rel="noopener noreferrer">Source Code</a>
             </div>
             </div>
         </div>
@@ -294,7 +299,7 @@
         <div class="cert-card">
             <h4>Software Testing</h4>
             <div class="cert-issuer">Digital Egypt Pioneers Initiative — DEPI</div>
-            <div class="cert-date">2024 – 2025</div>
+            <div class="cert-date">2024 - 2025</div>
         </div>
         <div class="cert-card">
             <h4>Microsoft Dynamics CRM</h4>
@@ -353,22 +358,124 @@
     © <span id="year"></span> Abdo Mohamed Abdo Abdelaziz — .NET Backend Developer
     </footer>
 
+    <div id="caseStudyModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+
+        <h1>CarWare – Car Marketplace Platform</h1>
+
+        <p>
+            A scalable backend platform built with ASP.NET Core Web API,
+            Clean Architecture, and CQRS.
+        </p>
+
+        <h2>Problem</h2>
+        <p>
+            Many car service centers rely on manual processes to manage
+            appointments, maintenance requests, and customer communication,
+            leading to inefficiencies and poor user experience.
+        </p>
+
+        <h2>Solution</h2>
+        <p>
+            Developed a scalable backend system that automates vehicle
+            management and service operations using ASP.NET Core Web API,
+            Clean Architecture, and CQRS.
+        </p>
+
+        <h2>Features</h2>
+
+        <ul>
+            <li>User Authentication & Authorization</li>
+            <li>Vehicle Management</li>
+            <li>Service Booking & Appointments</li>
+            <li>Inventory Management</li>
+            <li>Push Notifications using Firebase</li>
+            <li>Background Jobs using Hangfire</li>
+        </ul>
+
+        <h2>Technologies</h2>
+
+        <div class="tag-row">
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">C#</span>
+            <span class="tag">Entity Framework Core</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Clean Architecture</span>
+            <span class="tag">JWT</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Hangfire</span>
+            <span class="tag">AWS</span>
+        </div>
+
+        <h2>My Role</h2>
+
+        <p>
+            Backend Developer responsible for designing the
+            architecture, developing REST APIs, implementing authentication,
+            integrating third-party services, and leading the backend team.
+        </p>
+    </div>
+</div>
+
     <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent =
+        new Date().getFullYear();
 
-    document.getElementById('contactForm').addEventListener('submit', function(e){
+    document.getElementById('contactForm')
+        .addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            const myEmail = "abduh.mohamed188@gmail.com";
+            const subject = encodeURIComponent(
+                "Portfolio message from " + name
+            );
+
+            const body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\nMessage:\n" + message
+            );
+
+            window.location.href =
+                `mailto:${myEmail}?subject=${subject}&body=${body}`;
+        });
+
+    // ===== CASE STUDY MODAL =====
+
+    const modal =
+        document.getElementById('caseStudyModal');
+
+    const openBtn =
+        document.getElementById('openCaseStudy');
+
+    const closeBtn =
+        document.querySelector('.close-modal');
+
+    openBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        const name    = document.getElementById('name').value;
-        const email   = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
-
-        const myEmail = "abduh.mohamed188@gmail.com";
-        const subject = encodeURIComponent("Portfolio message from " + name);
-        const body    = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
-
-        window.location.href = `mailto:${myEmail}?subject=${subject}&body=${body}`;
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
     });
-    </script>
+
+    closeBtn.addEventListener('click', () => {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+    });
+</script>
+
 
     </body>
     </html>
